@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevdemodata"
+		},
+		"LS_CSVBULK_accountKey": {
+			"value": ""
+		},
+		"LS_EVENTFILES_accountKey": {
+			"value": ""
+		},
+		"LS_MANUALFILE_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_PARQUETBULK_accountKey": {
+			"value": ""
+		},
+		"LS_CSVBULK_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtrigger.dfs.core.windows.net/"
+		},
+		"LS_EVENTFILES_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvtrigger.dfs.core.windows.net/"
+		},
+		"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvouttrigger.dfs.core.windows.net/"
+		},
+		"LS_PARQUETBULK_properties_typeProperties_url": {
+			"value": "https://adlsdevcsvouttrigger.dfs.core.windows.net/"
+		},
+		"EVENTTRIGGER_MANUALFILES_properties_typeProperties_scope": {
+			"value": "/subscriptions/b08be712-d42e-4ba8-9d0a-16c65ac56cc2/resourceGroups/rgdevdemodata/providers/Microsoft.Storage/storageAccounts/adlsdevcsvtrigger"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
